@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AvaloniaApplication10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20bdd701df165087b26aaf03896f611ba44a4900")]
 [assembly: System.Reflection.AssemblyProductAttribute("AvaloniaApplication10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AvaloniaApplication10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

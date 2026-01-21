@@ -75,3 +75,4 @@
 /home/user/RiderProjects/AvaloniaApplication10/AvaloniaApplication10/obj/Debug/net8.0/AvaloniaApplication10.genruntimeconfig.cache
 /home/user/RiderProjects/AvaloniaApplication10/AvaloniaApplication10/obj/Debug/net8.0/ref/AvaloniaApplication10.dll
 /home/user/RiderProjects/AvaloniaApplication10/AvaloniaApplication10/bin/Debug/net8.0/purchases.json
+/home/user/RiderProjects/AvaloniaApplication10/AvaloniaApplication10/obj/Debug/net8.0/AvaloniaApplication10.sourcelink.json

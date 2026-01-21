@@ -16,6 +16,7 @@
     </Design.DataContext>
     <Grid RowDefinitions="Auto, Auto, *" ColumnDefinitions="Auto, Auto, Auto, Auto, Auto *" Margin="10"> 
     <DataGrid ItemsSource="{Binding Items}"
+              SelectedItem="{Binding SelectedItem}"
               AutoGenerateColumns="False">
         <DataGrid.Columns>
             <DataGridTextColumn

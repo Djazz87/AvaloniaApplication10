@@ -9,10 +9,22 @@ namespace AvaloniaApplication10.ViewModels;
 
 public partial class MainWindowViewModel : ViewModelBase
 {
+    private PurchaseItem _selectedItem;
     public ObservableCollection<PurchaseItem> Items { get; set; }
     public RelayCommand Add {get;set; }
     public RelayCommand remove {get;set; }
     public RelayCommand Save {get;set; }
+
+    public PurchaseItem SelectedItem
+    {
+        get => _selectedItem;
+        set
+        {
+            if (Equals(value, _selectedItem)) return;
+            _selectedItem = value;
+            OnPropertyChanged();
+        }
+    }
 
 
     public List<PurchaseItem> LoadFromFile()
@@ -51,7 +63,7 @@ public partial class MainWindowViewModel : ViewModelBase
 
     public void Remove()
     {
-        Items.Remove(Items.LastOrDefault());
+        Items.Remove(SelectedItem);
     }
 
     

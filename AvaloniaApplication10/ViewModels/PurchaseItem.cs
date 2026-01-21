@@ -15,10 +15,7 @@ public class PurchaseItem : INotifyPropertyChanged
         get  => _ItemName;
         set
         {
-            if (string.IsNullOrEmpty(value))
-            {
-                throw new ArgumentException("ItemName cannot be empty");
-            }
+           
             _ItemName = value;
         }
         
