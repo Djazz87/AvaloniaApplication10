@@ -1,0 +1,142 @@
+[
+  {
+    "Id": 1,
+    "ItemName": "Ноутбук Lenovo ThinkPad E14",
+    "UnitPrice": 78000,
+    "Quantity": 10,
+    "DiscountPercent": 12
+  },
+  {
+    "Id": 2,
+    "ItemName": "Монитор Dell UltraSharp U2723QE",
+    "UnitPrice": 42000,
+    "Quantity": 15,
+    "DiscountPercent": 8
+  },
+  {
+    "Id": 3,
+    "ItemName": "Системный блок HP ProDesk 400 G9",
+    "UnitPrice": 65000,
+    "Quantity": 8,
+    "DiscountPercent": 10
+  },
+  {
+    "Id": 4,
+    "ItemName": "Принтер Canon imageCLASS MF644Cdw",
+    "UnitPrice": 32000,
+    "Quantity": 5,
+    "DiscountPercent": 5
+  },
+  {
+    "Id": 5,
+    "ItemName": "Многофункциональное устройство Xerox VersaLink C405",
+    "UnitPrice": 48000,
+    "Quantity": 3,
+    "DiscountPercent": 15
+  },
+  {
+    "Id": 6,
+    "ItemName": "Сканер Epson WorkForce DS-530",
+    "UnitPrice": 18500,
+    "Quantity": 6,
+    "DiscountPercent": 0
+  },
+  {
+    "Id": 7,
+    "ItemName": "Клавиатура Logitech MX Keys",
+    "UnitPrice": 8900,
+    "Quantity": 25,
+    "DiscountPercent": 7
+  },
+  {
+    "Id": 8,
+    "ItemName": "Оптическая мышь Microsoft Classic Intellimouse",
+    "UnitPrice": 3200,
+    "Quantity": 30,
+    "DiscountPercent": 3
+  },
+  {
+    "Id": 9,
+    "ItemName": "ИБП APC Back-UPS BX1100CI-MS",
+    "UnitPrice": 12500,
+    "Quantity": 12,
+    "DiscountPercent": 10
+  },
+  {
+    "Id": 10,
+    "ItemName": "Сетевой коммутатор TP-Link TL-SG1024D",
+    "UnitPrice": 9800,
+    "Quantity": 4,
+    "DiscountPercent": 6
+  },
+  {
+    "Id": 11,
+    "ItemName": "Маркерная доска интерактивная SMART Board M640",
+    "UnitPrice": 180000,
+    "Quantity": 2,
+    "DiscountPercent": 20
+  },
+  {
+    "Id": 12,
+    "ItemName": "Проектор BenQ MH535FHD",
+    "UnitPrice": 55000,
+    "Quantity": 3,
+    "DiscountPercent": 12
+  },
+  {
+    "Id": 13,
+    "ItemName": "Наушники Jabra Evolve2 65",
+    "UnitPrice": 22000,
+    "Quantity": 20,
+    "DiscountPercent": 9
+  },
+  {
+    "Id": 14,
+    "ItemName": "Веб-камера Logitech Brio 4K",
+    "UnitPrice": 15000,
+    "Quantity": 18,
+    "DiscountPercent": 5
+  },
+  {
+    "Id": 15,
+    "ItemName": "Док-станция Dell WD19TB",
+    "UnitPrice": 28000,
+    "Quantity": 7,
+    "DiscountPercent": 11
+  },
+  {
+    "Id": 16,
+    "ItemName": "Жесткий диск Seagate IronWolf 8TB",
+    "UnitPrice": 19500,
+    "Quantity": 10,
+    "DiscountPercent": 4
+  },
+  {
+    "Id": 17,
+    "ItemName": "SSD Samsung 980 PRO 2TB",
+    "UnitPrice": 24000,
+    "Quantity": 14,
+    "DiscountPercent": 13
+  },
+  {
+    "Id": 18,
+    "ItemName": "Микрофон Shure MV7 USB",
+    "UnitPrice": 31000,
+    "Quantity": 5,
+    "DiscountPercent": 0
+  },
+  {
+    "Id": 19,
+    "ItemName": "Сервер Dell PowerEdge R350",
+    "UnitPrice": 320000,
+    "Quantity": 1,
+    "DiscountPercent": 25
+  },
+  {
+    "Id": 20,
+    "ItemName": "Телевизор Philips 65PUS7907 (для переговорной)",
+    "UnitPrice": 89000,
+    "Quantity": 2,
+    "DiscountPercent": 18
+  }
+]
